@@ -36,16 +36,15 @@ However, I realised at this point that I need to check my Data Connectors otherw
 
 Now the rule should be functioning and should trigger when the condition is met.
 
-## Simulating the Incident
+## Simulating the Incident 🏃‍♂️
 
 I loaded up the virtual machine using Windows' Remote Desktop Connection app and attempted to connect to it using a real account name, but the wrong password. 
 
-<img width="531" height="336" alt="image" src="https://github.com/user-attachments/assets/ac30ce82-594e-4d2d-bf36-232fcb2ea48d" />
 <img width="531" height="336" alt="image" src="https://github.com/user-attachments/assets/16aea0d7-f504-41a9-ae1d-c0f899ca268a" />
 
 As mentioned in my rule above, I had to incorrectly type in the password at least 3 times to trigger the rule.
 
-## Detection & Triage
+## Detection & Triage 🔍
 
 Checking my Sentinel logs I see the following:
 
@@ -78,14 +77,14 @@ Defender for Cloud only had Low recommendations and no alerts after changing the
 
 <img width="527" height="322" alt="image" src="https://github.com/user-attachments/assets/7c476c6f-3cb7-4868-9395-ef9a7788fd46" />
 
-## Post Incident Review
+## Post Incident Review 📝
 
 The Root Cause of this comes from allowing outside access to my VM, but this is necessary for the work I am currently carrying out. 
 The Lessons Learned were that early detection is King in the world of Cloud Security. Having rules set up that are both detailed, accurate and most importantly, pertinent can give me the edge in keeping my systems safe.
 
 I reset my password for the 'Bigman' account since that is the only active one and I wanted to be as safe as possible. I also sweeped through my VM to ensure I had implemented the best security practices and confirmed this using Defender for Cloud.
 
-### Preventive Recommendations
+### Preventive Recommendations 🔢
 
 Two suggestions here: 
 
